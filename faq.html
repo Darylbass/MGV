@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frequently Asked Questions — Mbock Global Ventures</title>
+<meta name="description" content="Get answers about MGV’s services, session requests, products and support inquiries.">
+<meta name="theme-color" content="#faf9f6">
+<meta property="og:title" content="FAQ &amp; Knowledge Base — Mbock Global Ventures">
+<meta property="og:description" content="Get answers about MGV’s services, session requests, products and support inquiries.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/hero-live.jpg">
+<link rel="icon" type="image/png" href="assets/favicon-96.png">
+<!-- Fonts — self-hosted (works fully offline / in previews) -->
+<link rel="preload" as="style" href="vendor/fonts/fonts.css">
+<link rel="stylesheet" href="vendor/fonts/fonts.css">
+<!-- Bootstrap — self-hosted -->
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap-used.css">
+<!-- Main styles -->
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>
+  [data-reveal]{opacity:1!important}
+  .curtain{display:none!important}
+  .hero__figure-clip{clip-path:none!important}
+  .vision__statement{opacity:1!important}
+  .footer__logo{opacity:1!important}
+</style></noscript>
+</head>
+<body>
+<a class="skip-link" href="#smooth-content">Skip to main content</a>
+
+<!-- ══════════════ AMBIENT BACKGROUND ══════════════ -->
+<canvas id="bgMetal" class="bg-metal" aria-hidden="true"></canvas>
+<div class="bg-fx" aria-hidden="true"></div>
+
+<!-- Page-transition curtain: never blocks the initial render -->
+<div class="curtain curtain--1" aria-hidden="true"></div>
+
+<!-- ══════════════ GLOBAL FX LAYERS ══════════════ -->
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"><span id="cursorLabel"></span></div>
+<canvas class="burst-canvas" id="burstCanvas" aria-hidden="true"></canvas>
+
+<!-- ══════════════ NAVBAR ══════════════ -->
+<header class="navbar-mgv" id="navbar">
+  <div class="nav-pill" id="navPill">
+    <a href="index.html" class="nav-logo" data-magnetic data-strength="0.25">
+      <img src="assets/logo-mono-black.png" srcset="assets/logo-mono-black-256.webp 256w" sizes="96px" alt="MGV — Mbock Global Ventures" class="nav-logo__img" decoding="async" width="900" height="412">
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <span class="nav-blob" id="navBlob" aria-hidden="true"></span>
+      <a href="index.html" class="nav-roll" data-nav><span class="roll"><span class="roll-i">Home</span><span class="roll-i" aria-hidden="true">Home</span></span></a>
+      <a href="vision.html" class="nav-roll" data-nav><span class="roll"><span class="roll-i">Vision</span><span class="roll-i" aria-hidden="true">Vision</span></span></a>
+      <a href="ventures.html" class="nav-roll" data-nav><span class="roll"><span class="roll-i">Ventures</span><span class="roll-i" aria-hidden="true">Ventures</span></span></a>
+      <a href="voices.html" class="nav-roll" data-nav><span class="roll"><span class="roll-i">Approach</span><span class="roll-i" aria-hidden="true">Approach</span></span></a>
+      <a href="faq.html" class="nav-roll" data-nav><span class="roll"><span class="roll-i">FAQ</span><span class="roll-i" aria-hidden="true">FAQ</span></span></a>
+      <a href="team.html" class="nav-roll" data-nav><span class="roll"><span class="roll-i">Team</span><span class="roll-i" aria-hidden="true">Team</span></span></a>
+      <a href="support.html" class="nav-roll" data-nav><span class="roll"><span class="roll-i">Support</span><span class="roll-i" aria-hidden="true">Support</span></span></a>
+    </nav>
+    <div class="nav-right">
+      <a href="#conversation" class="btn-pill btn-pill--dark nav-cta" data-open-conversation="general" data-context-label="General inquiry" data-magnetic data-strength="0.35">
+        <span class="btn-fill"></span><span class="btn-text">Start a conversation</span>
+      </a>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+    <!-- side dock: revealed when the pill is in its minimal logo-chip state -->
+    <nav class="nav-dock" id="navDock" aria-label="Quick navigation">
+      <a href="vision.html">Vision</a>
+      <a href="ventures.html">Ventures</a>
+      <a href="voices.html">Approach</a>
+      <a href="faq.html">FAQ</a>
+      <a href="team.html">Team</a>
+      <a href="moments.html">Field Notes</a>
+      <a href="support.html">Support</a>
+      <a href="booking.html" class="dock-cta">Request ↗</a>
+    </nav>
+    <div class="nav-progress" aria-hidden="true"><span id="navProgress"></span></div>
+  </div>
+</header>
+
+<!-- ══════════════ MOBILE MENU ══════════════ -->
+<div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+  <div class="menu-overlay__inner">
+    <nav class="menu-links" aria-label="Mobile">
+      <a href="index.html" class="menu-link"><span class="menu-link__idx">00</span><span class="menu-link__text">Home</span></a>
+      <a href="vision.html" class="menu-link"><span class="menu-link__idx">01</span><span class="menu-link__text">Vision</span></a>
+      <a href="ventures.html" class="menu-link"><span class="menu-link__idx">02</span><span class="menu-link__text">Ventures</span></a>
+      <a href="voices.html" class="menu-link"><span class="menu-link__idx">03</span><span class="menu-link__text">Approach</span></a>
+      <a href="faq.html" class="menu-link"><span class="menu-link__idx">04</span><span class="menu-link__text">FAQ</span></a>
+      <a href="team.html" class="menu-link"><span class="menu-link__idx">05</span><span class="menu-link__text">Team</span></a>
+      <a href="booking.html" class="menu-link"><span class="menu-link__idx">06</span><span class="menu-link__text">Request a Session</span></a>
+      <a href="support.html" class="menu-link"><span class="menu-link__idx">07</span><span class="menu-link__text">Support</span></a>
+    </nav>
+    <div class="menu-subpills"><a class="menu-subpill" href="consulting.html">Consulting</a><a class="menu-subpill" href="education.html">Education</a><a class="menu-subpill" href="contracting.html">Contracting</a><a class="menu-subpill" href="products.html">Products</a><a class="menu-subpill" href="moments.html">Field Notes</a><a class="menu-subpill" href="support.html">Support</a></div>
+    <div class="menu-meta">
+      <div>
+        <span class="meta-label">Reach us</span>
+        <a href="mailto:Joel.Mbock@MbockGlobalVentures.com" class="menu-mail">Joel.Mbock@MbockGlobalVentures.com</a>
+      </div>
+      <div>
+        <span class="meta-label">Headquarters</span>
+        <p>536 Applewood Drive<br>Fort Washington, PA 19034</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<main id="smooth-content" tabindex="-1"><header class="page-hero page-hero--faq"><div class="container-mgv"><div class="crumb-row"><nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="cur">Knowledge Base</span></nav></div><div class="section-tag" data-reveal>Knowledge Base · Mbock Global Ventures</div><h1 class="page-hero__title" data-reveal>Clear answers.<br><em>Before the first call.</em></h1><p class="page-hero__lead" data-reveal>Browse answers about MGV’s services, session requests, support and how this website works.</p><div class="page-hero__actions" data-reveal><a class="btn-pill btn-pill--dark" href="booking.html"><span class="btn-fill"></span><span class="btn-text">Request a discovery call</span></a><button class="btn-pill btn-pill--ghost" type="button" data-open-conversation="general"><span class="btn-fill"></span><span class="btn-text">Start a conversation</span></button></div></div></header><section class="section-pad"><div class="container-mgv" id="faqKnowledgeBase"><div class="section-head" data-reveal><span class="section-idx">[ 01 ]</span><span class="section-tag">MGV Knowledge Base</span></div><div class="faq-toolbar"><div class="faq-search-wrap"><svg class="faq-search-ic" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg><input id="faqSearchInput" class="faq-search" type="search" placeholder="Search questions & answers..." aria-label="Search frequently asked questions"></div><div class="filter-pills"><button class="filter-pill is-active" data-faq-cat="all">All</button><button class="filter-pill" data-faq-cat="general">General</button><button class="filter-pill" data-faq-cat="consulting">Consulting</button><button class="filter-pill" data-faq-cat="education">Education</button><button class="filter-pill" data-faq-cat="contracting">Contracting</button><button class="filter-pill" data-faq-cat="products">Products</button><button class="filter-pill" data-faq-cat="booking">Booking</button><button class="filter-pill" data-faq-cat="support">Support</button></div></div><div class="accordion accordion-mgv" id="faqAccordion"><div class="accordion-item faq-entry" data-cat="general" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx1" aria-expanded="false"><span class="faq-idx">01</span>What does MGV do?</button></h3><div id="faqx1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">MGV works across consulting, music education, musician contracting, and merchandise and fragrance. We also support creative production.</div></div></div><div class="accordion-item faq-entry" data-cat="general" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx2" aria-expanded="false"><span class="faq-idx">02</span>Where is MGV based?</button></h3><div id="faqx2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">MGV is based at 536 Applewood Drive, Fort Washington, PA 19034. Cross-border inquiries are welcome; scope and arrangements are confirmed case by case.</div></div></div><div class="accordion-item faq-entry" data-cat="consulting" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx3" aria-expanded="false"><span class="faq-idx">03</span>What does a consulting engagement include?</button></h3><div id="faqx3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Work may include setting goals and scope, building a project plan, coordinating people, tracking risks and handing over clear documentation.</div></div></div><div class="accordion-item faq-entry" data-cat="education" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx4" aria-expanded="false"><span class="faq-idx">04</span>Can an individual book music mentorship?</button></h3><div id="faqx4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes. Share your instrument or voice, experience and goals through the individual inquiry form. MGV can discuss format, schedule and terms with you.</div></div></div><div class="accordion-item faq-entry" data-cat="education" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx5" aria-expanded="false"><span class="faq-idx">05</span>Can you design a program for an institution?</button></h3><div id="faqx5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Yes. Schools, ministries and arts organizations can inquire about music programs, residencies, masterclasses, group instruction or coaching.</div></div></div><div class="accordion-item faq-entry" data-cat="contracting" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx6" aria-expanded="false"><span class="faq-idx">06</span>How do I hire musicians for an event?</button></h3><div id="faqx6" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Share the date, location, format, instruments and production needs. MGV can review the request and discuss a lineup and coordination.</div></div></div><div class="accordion-item faq-entry" data-cat="contracting" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx7" aria-expanded="false"><span class="faq-idx">07</span>Can musicians apply to the MGV roster?</button></h3><div id="faqx7" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Use the Individual / Artist form and select the roster option. Include your instruments and a portfolio or performance video link.</div></div></div><div class="accordion-item faq-entry" data-cat="products" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx8" aria-expanded="false"><span class="faq-idx">08</span>Can I purchase the Soulful Music fragrance or develop products with MGV?</button></h3><div id="faqx8" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">MGV’s Soulful Music fragrance is available for purchase. MGV also helps other brands develop apparel, event merchandise, fragrance and gifts, from product strategy through sourcing, packaging and launch planning. Use the inquiry form for purchase or project questions.</div></div></div><div class="accordion-item faq-entry" data-cat="booking" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx9" aria-expanded="false"><span class="faq-idx">09</span>How do session requests work?</button></h3><div id="faqx9" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Choose a service, date and preferred time. The page prepares an email draft and calendar file on your device. Nothing is sent, and no time is reserved, until you review and send the request. MGV confirms the session.</div></div></div><div class="accordion-item faq-entry" data-cat="booking" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx10" aria-expanded="false"><span class="faq-idx">10</span>Are the listed times live availability?</button></h3><div id="faqx10" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">No. The dates and times are examples, not live availability. The page does not connect to MGV’s calendar or hold a time.</div></div></div><div class="accordion-item faq-entry" data-cat="support" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx11" aria-expanded="false"><span class="faq-idx">11</span>Can I make a donation through this website?</button></h3><div id="faqx11" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">No. This website does not accept or process payments. MGV’s beneficiary, charitable status and tax treatment are not confirmed here. Verify the recipient, payment instructions and terms directly with MGV before sending funds.</div></div></div><div class="accordion-item faq-entry" data-cat="support" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx12" aria-expanded="false"><span class="faq-idx">12</span>Can a company sponsor a scholarship or event?</button></h3><div id="faqx12" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Organizations can inquire about scholarships, instrument access, community performances or other partnerships. Program details, recognition and terms must be confirmed directly with MGV.</div></div></div><div class="accordion-item faq-entry" data-cat="general" data-reveal><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqx13" aria-expanded="false"><span class="faq-idx">13</span>How do we start?</button></h3><div id="faqx13" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Use the inquiry form or request a session. The form prepares an email draft on your device; it does not send or store your information.</div></div></div></div><div class="faq-empty" id="faqEmptyState">No answer matches that search. Try another term or ask the MGV team.</div><div class="section-more"><span class="section-more__note">Tell us how we can help.</span><button class="link-arrow" type="button" data-open-conversation="general">Ask a follow-up question <i>↗</i></button></div></div></section>
+<!-- ══════════════ FOOTER / CONTACT ══════════════ -->
+<footer class="footer" id="contact">
+  <div class="footer__scan" aria-hidden="true"></div>
+  <div class="container-mgv">
+    <div class="footer__cta">
+      <img src="assets/logo-full-white.png" srcset="assets/logo-full-white-256.webp 256w, assets/logo-full-white-480.webp 480w, assets/logo-full-white-800.webp 800w" sizes="(max-width: 767px) 200px, 340px" alt="Mbock Global Ventures" class="footer__logo" data-reveal loading="lazy" decoding="async" width="1400" height="737">
+      <div class="footer__slogan" data-reveal data-delay="0.08">Ready to get started?</div>
+      <h2 class="footer__title" data-reveal>What are you<br><em>working on?</em></h2>
+      <div class="footer__actions">
+        <button type="button" class="btn-pill btn-pill--light" data-open-conversation="general" data-context-label="General inquiry"><span class="btn-fill"></span><span class="btn-text">Start a conversation</span></button>
+        <a href="booking.html" class="btn-pill btn-pill--ghost footer__booking-cta"><span class="btn-fill"></span><span class="btn-text">Request a discovery call</span></a>
+      </div>
+      <div class="footer__mailrow" data-reveal>
+        <a href="mailto:Joel.Mbock@MbockGlobalVentures.com" class="btn-pill btn-pill--light footer__mail" data-magnetic data-strength="0.4">
+          <span class="btn-fill"></span><span class="btn-text">Joel.Mbock@MbockGlobalVentures.com</span>
+        </a>
+        <button type="button" class="copy-btn" id="copyEmail" data-email="Joel.Mbock@MbockGlobalVentures.com" data-magnetic data-strength="0.5" aria-label="Copy email address" data-tip="Copy">
+          <svg class="ic-copy" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h9a2 2 0 0 1 2 2v11h-2V5H8V3zm-3 4h9a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2zm0 2v11h9V9H5v2z" fill-rule="evenodd"/></svg>
+          <svg class="ic-check" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 15.2 5.4 11.1 4 12.5l5.5 5.5L20 7.5l-1.4-1.4z"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__col">
+        <span class="footer__label">Sitemap</span>
+        <a href="index.html" class="footer-link">Home</a>
+        <a href="vision.html" class="footer-link">Vision</a>
+        <a href="ventures.html" class="footer-link">Ventures</a>
+        <a href="voices.html" class="footer-link">Approach</a>
+        <a href="faq.html" class="footer-link">FAQ</a>
+        <a href="team.html" class="footer-link">Meet the Team</a>
+        <a href="moments.html" class="footer-link">Field Notes</a>
+        <a href="booking.html" class="footer-link">Request a Session</a>
+        <a href="support.html" class="footer-link">Support</a>
+      </div>
+      <div class="footer__col">
+        <span class="footer__label">Ventures</span>
+        <a href="consulting.html" class="footer-link">Consulting</a>
+        <a href="education.html" class="footer-link">Music Education</a>
+        <a href="contracting.html" class="footer-link">Contracting</a>
+        <a href="products.html" class="footer-link">Merch &amp; Fragrance</a>
+      </div>
+      <div class="footer__col">
+        <span class="footer__label">Headquarters</span>
+        <p class="footer__text">536 Applewood Drive<br>Fort Washington, PA 19034<br>United States</p>
+        <p class="footer__text footer__time">Philadelphia — <span id="localTime">--:--:--</span></p>
+      </div>
+      <div class="footer__col">
+        <span class="footer__label">Connect</span>
+        <!-- glass social cluster — adapted from Uiverse (MIT) into the MGV design language -->
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=61584336840219" target="_blank" rel="noopener" class="soc-btn" aria-label="Mbock Global Ventures on Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 9H16l.5-3h-3V4.5c0-.9.3-1.5 1.6-1.5H16.6V.2C16.3.1 15.4 0 14.3 0 11.7 0 10 1.5 10 4.2V6H7v3h3v9h3.5V9z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@joelmbockofficial8193" target="_blank" rel="noopener" class="soc-btn" aria-label="Joel Mbock Official on YouTube">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.9V8.1l6.6 3.9-6.6 3.9Z"/></svg>
+          </a>
+          <a href="mailto:Joel.Mbock@MbockGlobalVentures.com?subject=Connect%20with%20MGV" class="soc-btn" aria-label="Email Mbock Global Ventures">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5h18a1.5 1.5 0 0 1 1.5 1.5v10a1.5 1.5 0 0 1-1.5 1.5H3A1.5 1.5 0 0 1 1.5 17V7A1.5 1.5 0 0 1 3 5.5Z"/><path d="m2.5 7 9.5 7 9.5-7"/></svg>
+          </a>
+        </div>
+        <p class="footer__text footer__social-note">Follow MGV.</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="year">2026</span> Mbock Global Ventures LLC. All rights reserved.</span>
+      <span class="footer__bottom-links"><a href="legal.html#privacy">Privacy</a><a href="legal.html#terms">Terms</a></span>
+      <button class="to-top" id="toTop" aria-label="Back to top">Back to top <span>↑</span></button>
+    </div>
+    <div class="footer__giant" aria-hidden="true">MGV</div>
+  </div>
+</footer>
+</main>
+<!-- ══════════════ CONTEXTUAL CONVERSATION STUDIO ══════════════ -->
+<div class="mgv-modal" id="convModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="convTitle">
+  <div class="mgv-modal__dialog" role="document">
+    <div class="mgv-modal__top"><div><span class="mgv-modal__ctx" id="convContextBadge">MGV inquiry</span><h2 class="mgv-modal__title" id="convTitle">Start a <em>conversation.</em></h2><p class="section-lead mb-0">Choose the option that best describes your inquiry.</p></div><button type="button" class="mgv-modal__close" data-close-conversation aria-label="Close conversation form">×</button></div>
+    <div id="convFormStage">
+      <div class="entity-tabs" role="tablist" aria-label="Choose who is contacting MGV">
+        <button class="entity-tab is-active" type="button" role="tab" aria-selected="true" data-entity-tab="individual"><strong><i class="et-dot"></i> Individual / Artist</strong><span>For artists, musicians and individuals exploring training, services, products or support.</span></button>
+        <button class="entity-tab" type="button" role="tab" aria-selected="false" data-entity-tab="organization"><strong><i class="et-dot"></i> Organization / Company</strong><span>For consulting, education, production, product development or partnership inquiries.</span></button>
+      </div>
+      <p class="mgv-hint mgv-form-note" role="note">This form prepares an email draft on your device for review. It does not send or store your information.</p>
+      <div id="paneIndividual">
+        <form id="formIndividual" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="indName">Your name *</label><input class="mgv-input" id="indName" name="name" autocomplete="name" required placeholder="Full name"></div></div>
+            <div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="indEmail">Email *</label><input type="email" class="mgv-input" id="indEmail" name="email" autocomplete="email" required placeholder="you@example.com"></div></div>
+          </div>
+          <div class="row g-3"><div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="indPhone">Phone / WhatsApp (optional)</label><input class="mgv-input" id="indPhone" name="phone" autocomplete="tel" placeholder="Include country code"></div></div><div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="indTrackSelect">What brings you here? *</label><select class="mgv-select" id="indTrackSelect" name="track"><option value="general">General question</option><option value="consulting">Consulting</option><option value="education">Music training</option><option value="contracting">Hire a musician / Join the roster</option><option value="products">Products and fragrance</option><option value="support">Support and sponsorship</option></select></div></div></div>
+          <div class="ctx-subbox" id="indCtxBox"></div>
+          <div class="mgv-field"><label class="mgv-label" for="indMessage">What would you like help with? *</label><textarea class="mgv-textarea" id="indMessage" name="message" required placeholder="Tell us what you need help with, your goal and your timeline..."></textarea></div>
+          <label class="d-flex align-items-start gap-2 mb-3 mgv-consent"><input type="checkbox" name="consent" required class="mgv-consent__check"><span>I understand this form prepares an email draft on my device. I will review it and choose whether to send it. *</span></label>
+          <button class="btn-pill btn-pill--dark" type="submit"><span class="btn-fill"></span><span class="btn-text">Prepare inquiry ↗</span></button>
+        </form>
+      </div>
+      <div id="paneOrganization" hidden>
+        <form id="formOrganization" novalidate>
+          <div class="row g-3">
+            <div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="orgName">Contact name *</label><input class="mgv-input" id="orgName" name="contact_name" autocomplete="name" required placeholder="Your name"></div></div>
+            <div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="orgEmail">Work email *</label><input type="email" class="mgv-input" id="orgEmail" name="email" autocomplete="email" required placeholder="name@company.com"></div></div>
+          </div>
+          <div class="row g-3">
+            <div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="orgCompany">Organization *</label><input class="mgv-input" id="orgCompany" name="organization" required placeholder="Legal or trading name"></div></div>
+            <div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="orgRole">Your title / role</label><input class="mgv-input" id="orgRole" name="role" placeholder="e.g., Director, Operations"></div></div>
+          </div>
+          <div class="row g-3"><div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="orgPhone">Phone / WhatsApp (optional)</label><input class="mgv-input" id="orgPhone" name="phone" autocomplete="tel" placeholder="Include country code"></div></div><div class="col-md-6"><div class="mgv-field"><label class="mgv-label" for="orgTrackSelect">Area of interest *</label><select class="mgv-select" id="orgTrackSelect" name="track"><option value="general">General inquiry</option><option value="consulting">Project and operations consulting</option><option value="education">Music education</option><option value="contracting">Event musicians and production</option><option value="products">Products and fragrance</option><option value="support">Sponsorship and community support</option></select></div></div></div>
+          <div class="ctx-subbox" id="orgCtxBox"></div>
+          <div class="mgv-field"><label class="mgv-label" for="orgMessage">Project details *</label><textarea class="mgv-textarea" id="orgMessage" name="message" required placeholder="Share your goals, key people and preferred timeline..."></textarea></div>
+          <label class="d-flex align-items-start gap-2 mb-3 mgv-consent"><input type="checkbox" name="consent" required class="mgv-consent__check"><span>I understand this form prepares an email draft on my device. I will review it and choose whether to send it. *</span></label>
+          <button class="btn-pill btn-pill--dark" type="submit"><span class="btn-fill"></span><span class="btn-text">Prepare inquiry ↗</span></button>
+        </form>
+      </div>
+    </div>
+    <div class="confirm-box" id="convSuccess" hidden>
+      <span class="confirm-box__ref" id="convRefCode">MGV-INQ-0000</span><h4>Your inquiry is ready to review.</h4><p id="convSuccessSummary"></p>
+      <div class="confirm-actions"><a class="btn-sm-pill btn-sm-pill--gold" id="convMailBtn" href="mailto:Joel.Mbock@MbockGlobalVentures.com">Open email draft ↗</a><button type="button" class="btn-sm-pill" id="convCopyBtn">Copy inquiry</button><button type="button" class="btn-sm-pill" id="convDownloadBtn">Download inquiry</button><button type="button" class="btn-sm-pill" id="convBookBtn">View session options →</button><button type="button" class="btn-sm-pill" id="convResetBtn">Start a new inquiry</button></div>
+    </div>
+  </div>
+</div>
+<!-- ══════════════ CINEMA LIGHTBOX ══════════════ -->
+<div class="mgv-lightbox" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Field Notes preview"><div class="mgv-lightbox__inner"><div class="mgv-lightbox__stage" id="lightboxStage"></div><div class="mgv-lightbox__bar"><span class="mgv-lightbox__cap" id="lightboxCaption"></span><div class="confirm-actions" id="lightboxActions"></div></div></div></div>
+
+<!-- Libraries — self-hosted -->
+<script src="vendor/gsap/gsap.min.js"></script>
+<script src="vendor/gsap/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis/lenis.min.js"></script>
+<script>
+/* If an animation dependency fails, keep the already-visible page static. */
+if (!window.gsap || !window.ScrollTrigger) document.documentElement.classList.add('no-anim');
+</script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+[
+  {
+    "marks": {
+      "domReady": 418,
+      "load": 420,
+      "overlayGone": 6125,
+      "navAvailable": 6125,
+      "headingVisible": 6126,
+      "usableFirstScreen": 6126
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 168
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 168
+      }
+    ],
+    "lcp": 4720,
+    "longTaskCount": 66,
+    "longTaskBlockingMs": 223,
+    "navigation": {
+      "domContentLoaded": 420,
+      "load": 425,
+      "responseEnd": 11,
+      "htmlBytes": 216726
+    },
+    "resourceCount": 26,
+    "resourceBytes": 2426878,
+    "largestResources": [
+      {
+        "name": "assets/img/hero-live.jpg",
+        "bytes": 311746,
+        "end": 34,
+        "duration": 18
+      },
+      {
+        "name": "assets/img/contracting-bass-live.jpg",
+        "bytes": 260485,
+        "end": 54,
+        "duration": 38
+      },
+      {
+        "name": "vendor/bootstrap/bootstrap.min.css",
+        "bytes": 232803,
+        "end": 24,
+        "duration": 9
+      },
+      {
+        "name": "assets/img/vision-live.jpg",
+        "bytes": 227587,
+        "end": 143,
+        "duration": 3
+      },
+      {
+        "name": "assets/img/fragrance-bottle.webp",
+        "bytes": 165796,
+        "end": 57,
+        "duration": 40
+      },
+      {
+        "name": "css/style.css",
+        "bytes": 131510,
+        "end": 29,
+        "duration": 14
+      },
+      {
+        "name": "assets/img/mom-03.jpg",
+        "bytes": 126121,
+        "end": 40,
+        "duration": 23
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 120753,
+        "end": 53,
+        "duration": 36
+      },
+      {
+        "name": "assets/logo-full-white.png",
+        "bytes": 95551,
+        "end": 62,
+        "duration": 46
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 94210,
+        "end": 62,
+        "duration": 13
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "local",
+    "errors": []
+  },
+  {
+    "marks": {
+      "domReady": 13356,
+      "load": 13580,
+      "overlayGone": 18811,
+      "navAvailable": 18811,
+      "headingVisible": 18812,
+      "usableFirstScreen": 18812
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 7444
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 7444
+      }
+    ],
+    "lcp": 17336,
+    "longTaskCount": 103,
+    "longTaskBlockingMs": 2888,
+    "navigation": {
+      "domContentLoaded": 13361,
+      "load": 13590,
+      "responseEnd": 5579,
+      "htmlBytes": 216726
+    },
+    "resourceCount": 26,
+    "resourceBytes": 2426878,
+    "largestResources": [
+      {
+        "name": "assets/img/hero-live.jpg",
+        "bytes": 311746,
+        "end": 9419,
+        "duration": 9201
+      },
+      {
+        "name": "assets/img/contracting-bass-live.jpg",
+        "bytes": 260485,
+        "end": 10948,
+        "duration": 10693
+      },
+      {
+        "name": "vendor/bootstrap/bootstrap.min.css",
+        "bytes": 232803,
+        "end": 7109,
+        "duration": 6925
+      },
+      {
+        "name": "assets/img/vision-live.jpg",
+        "bytes": 227587,
+        "end": 13476,
+        "duration": 6056
+      },
+      {
+        "name": "assets/img/fragrance-bottle.webp",
+        "bytes": 165796,
+        "end": 9178,
+        "duration": 8923
+      },
+      {
+        "name": "css/style.css",
+        "bytes": 131510,
+        "end": 4179,
+        "duration": 3995
+      },
+      {
+        "name": "assets/img/mom-03.jpg",
+        "bytes": 126121,
+        "end": 5324,
+        "duration": 5068
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 120753,
+        "end": 12786,
+        "duration": 7200
+      },
+      {
+        "name": "assets/logo-full-white.png",
+        "bytes": 95551,
+        "end": 12703,
+        "duration": 12329
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 94210,
+        "end": 12118,
+        "duration": 4978
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "constrained",
+    "errors": []
+  },
+  {
+    "marks": {
+      "domReady": 5258,
+      "overlayGone": 5266,
+      "navAvailable": 5266,
+      "headingVisible": 5266,
+      "usableFirstScreen": 5266,
+      "load": 12180
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 4908
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 4908
+      }
+    ],
+    "lcp": 5356,
+    "longTaskCount": 8,
+    "longTaskBlockingMs": 476,
+    "navigation": {
+      "domContentLoaded": 5261,
+      "load": 12189,
+      "responseEnd": 395,
+      "htmlBytes": 37561
+    },
+    "resourceCount": 20,
+    "resourceBytes": 2305219,
+    "largestResources": [
+      {
+        "name": "assets/img/team-djeuta-daryl.jpg",
+        "bytes": 483133,
+        "end": 12134,
+        "duration": 7273
+      },
+      {
+        "name": "assets/img/team-joel-stripes.jpg",
+        "bytes": 400085,
+        "end": 11676,
+        "duration": 6819
+      },
+      {
+        "name": "vendor/bootstrap/bootstrap.min.css",
+        "bytes": 232803,
+        "end": 4604,
+        "duration": 4429
+      },
+      {
+        "name": "assets/img/team-endale-yvette.jpg",
+        "bytes": 203584,
+        "end": 9817,
+        "duration": 4333
+      },
+      {
+        "name": "assets/img/team-brenda-mbock.jpg",
+        "bytes": 158398,
+        "end": 9028,
+        "duration": 4171
+      },
+      {
+        "name": "css/style.css",
+        "bytes": 131510,
+        "end": 3658,
+        "duration": 3484
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 120753,
+        "end": 4528,
+        "duration": 4132
+      },
+      {
+        "name": "assets/logo-full-white.png",
+        "bytes": 95551,
+        "end": 3140,
+        "duration": 2856
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 94210,
+        "end": 7115,
+        "duration": 2475
+      },
+      {
+        "name": "vendor/bootstrap/bootstrap.bundle.min.js",
+        "bytes": 80721,
+        "end": 2901,
+        "duration": 2505
+      }
+    ],
+    "heroImageReady": null,
+    "teamCardCount": 6,
+    "name": "team",
+    "errors": []
+  },
+  {
+    "marks": {
+      "domReady": 906,
+      "load": 914,
+      "overlayGone": 6466,
+      "navAvailable": 6466,
+      "headingVisible": 6466,
+      "usableFirstScreen": 6466
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 68
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 168
+      }
+    ],
+    "lcp": 5044,
+    "longTaskCount": 97,
+    "longTaskBlockingMs": 635,
+    "navigation": {
+      "domContentLoaded": 908,
+      "load": 916,
+      "responseEnd": 310,
+      "htmlBytes": 17014335
+    },
+    "resourceCount": 0,
+    "resourceBytes": 0,
+    "largestResources": [],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "standalone",
+    "errors": []
+  },
+  {
+    "marks": {
+      "domReady": 3231,
+      "load": 3261,
+      "overlayGone": 8112,
+      "navAvailable": 8112,
+      "headingVisible": 8113,
+      "usableFirstScreen": 8113
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 276
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 452
+      }
+    ],
+    "lcp": 6724,
+    "longTaskCount": 105,
+    "longTaskBlockingMs": 4231,
+    "navigation": {
+      "domContentLoaded": 3238,
+      "load": 3272,
+      "responseEnd": 1160,
+      "htmlBytes": 17014335
+    },
+    "resourceCount": 0,
+    "resourceBytes": 0,
+    "largestResources": [],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "standalone-cpu",
+    "errors": []
+  }
+]

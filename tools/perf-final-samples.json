@@ -1,0 +1,613 @@
+[
+  {
+    "marks": {
+      "navAvailable": 3001,
+      "headingVisible": 3002,
+      "usableFirstScreen": 3002,
+      "domReady": 3670,
+      "load": 4036
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 3060
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 3060
+      }
+    ],
+    "lcp": 3060,
+    "longTaskCount": 46,
+    "longTaskBlockingMs": 1677,
+    "navigation": {
+      "domContentLoaded": 3673,
+      "load": 4082,
+      "responseEnd": 776,
+      "htmlBytes": 49910
+    },
+    "resourceCount": 17,
+    "resourceBytes": 665822,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129763,
+        "end": 2696,
+        "duration": 2520
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2801,
+        "duration": 2022
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2358,
+        "duration": 1580
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3858,
+        "duration": 1127
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1968,
+        "duration": 1189
+      },
+      {
+        "name": "assets/logo-mono-black.png",
+        "bytes": 36453,
+        "end": 1278,
+        "duration": 1099
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3603,
+        "duration": 886
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 3536,
+        "duration": 749
+      },
+      {
+        "name": "vendor/fonts/f16.woff2",
+        "bytes": 22128,
+        "end": 3558,
+        "duration": 771
+      },
+      {
+        "name": "vendor/fonts/f13.woff2",
+        "bytes": 21032,
+        "end": 3881,
+        "duration": 1094
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "constrained",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 2782,
+      "headingVisible": 2782,
+      "usableFirstScreen": 2782,
+      "domReady": 3117,
+      "load": 4764
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 2868
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 2868
+      }
+    ],
+    "lcp": 2868,
+    "longTaskCount": 7,
+    "longTaskBlockingMs": 484,
+    "navigation": {
+      "domContentLoaded": 3146,
+      "load": 4765,
+      "responseEnd": 388,
+      "htmlBytes": 36338
+    },
+    "resourceCount": 19,
+    "resourceBytes": 839907,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129763,
+        "end": 2540,
+        "duration": 2373
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2623,
+        "duration": 2232
+      },
+      {
+        "name": "assets/logo-full-white.png",
+        "bytes": 95551,
+        "end": 4716,
+        "duration": 1916
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2076,
+        "duration": 1684
+      },
+      {
+        "name": "assets/img/team-endale-yvette-480.webp",
+        "bytes": 53606,
+        "end": 4565,
+        "duration": 1167
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3981,
+        "duration": 1382
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1655,
+        "duration": 1263
+      },
+      {
+        "name": "assets/img/team-joel-stripes-480.webp",
+        "bytes": 38642,
+        "end": 4311,
+        "duration": 1511
+      },
+      {
+        "name": "assets/logo-mono-black.png",
+        "bytes": 36453,
+        "end": 1296,
+        "duration": 1125
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3468,
+        "duration": 889
+      }
+    ],
+    "heroImageReady": null,
+    "teamCardCount": 6,
+    "name": "team",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 3008,
+      "headingVisible": 3008,
+      "usableFirstScreen": 3008,
+      "domReady": 3464,
+      "load": 4073
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 3072
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 3072
+      }
+    ],
+    "lcp": 3072,
+    "longTaskCount": 47,
+    "longTaskBlockingMs": 1584,
+    "navigation": {
+      "domContentLoaded": 3502,
+      "load": 4082,
+      "responseEnd": 757,
+      "htmlBytes": 49910
+    },
+    "resourceCount": 17,
+    "resourceBytes": 665822,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129763,
+        "end": 2698,
+        "duration": 2521
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2797,
+        "duration": 2038
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2346,
+        "duration": 1589
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3892,
+        "duration": 1142
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1964,
+        "duration": 1205
+      },
+      {
+        "name": "assets/logo-mono-black.png",
+        "bytes": 36453,
+        "end": 1296,
+        "duration": 1103
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3622,
+        "duration": 883
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 3546,
+        "duration": 746
+      },
+      {
+        "name": "vendor/fonts/f16.woff2",
+        "bytes": 22128,
+        "end": 3554,
+        "duration": 754
+      },
+      {
+        "name": "vendor/fonts/f13.woff2",
+        "bytes": 21032,
+        "end": 3899,
+        "duration": 1096
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "constrained",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 2760,
+      "headingVisible": 2761,
+      "usableFirstScreen": 2761,
+      "domReady": 3053,
+      "load": 4757
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 2848
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 2848
+      }
+    ],
+    "lcp": 2848,
+    "longTaskCount": 8,
+    "longTaskBlockingMs": 393,
+    "navigation": {
+      "domContentLoaded": 3064,
+      "load": 4761,
+      "responseEnd": 389,
+      "htmlBytes": 36338
+    },
+    "resourceCount": 19,
+    "resourceBytes": 839907,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129763,
+        "end": 2542,
+        "duration": 2372
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2623,
+        "duration": 2228
+      },
+      {
+        "name": "assets/logo-full-white.png",
+        "bytes": 95551,
+        "end": 4716,
+        "duration": 1939
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2077,
+        "duration": 1688
+      },
+      {
+        "name": "assets/img/team-endale-yvette-480.webp",
+        "bytes": 53606,
+        "end": 4574,
+        "duration": 1338
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3974,
+        "duration": 1382
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1657,
+        "duration": 1264
+      },
+      {
+        "name": "assets/img/team-joel-stripes-480.webp",
+        "bytes": 38642,
+        "end": 4304,
+        "duration": 1527
+      },
+      {
+        "name": "assets/logo-mono-black.png",
+        "bytes": 36453,
+        "end": 1296,
+        "duration": 1117
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3494,
+        "duration": 918
+      }
+    ],
+    "heroImageReady": null,
+    "teamCardCount": 6,
+    "name": "team",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 2990,
+      "headingVisible": 2990,
+      "usableFirstScreen": 2990,
+      "domReady": 3489,
+      "load": 3980
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 3048
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 3048
+      }
+    ],
+    "lcp": 3048,
+    "longTaskCount": 48,
+    "longTaskBlockingMs": 1578,
+    "navigation": {
+      "domContentLoaded": 3531,
+      "load": 4024,
+      "responseEnd": 771,
+      "htmlBytes": 49910
+    },
+    "resourceCount": 17,
+    "resourceBytes": 665822,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129763,
+        "end": 2699,
+        "duration": 2526
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2796,
+        "duration": 2023
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2355,
+        "duration": 1583
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3886,
+        "duration": 1139
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1964,
+        "duration": 1192
+      },
+      {
+        "name": "assets/logo-mono-black.png",
+        "bytes": 36453,
+        "end": 1267,
+        "duration": 1093
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3606,
+        "duration": 872
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 3539,
+        "duration": 746
+      },
+      {
+        "name": "vendor/fonts/f16.woff2",
+        "bytes": 22128,
+        "end": 3547,
+        "duration": 753
+      },
+      {
+        "name": "vendor/fonts/f13.woff2",
+        "bytes": 21032,
+        "end": 3892,
+        "duration": 1098
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "constrained",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 2764,
+      "headingVisible": 2764,
+      "usableFirstScreen": 2764,
+      "domReady": 3116,
+      "load": 4730
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 2848
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 2848
+      }
+    ],
+    "lcp": 2848,
+    "longTaskCount": 9,
+    "longTaskBlockingMs": 427,
+    "navigation": {
+      "domContentLoaded": 3117,
+      "load": 4737,
+      "responseEnd": 366,
+      "htmlBytes": 36338
+    },
+    "resourceCount": 19,
+    "resourceBytes": 839907,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129763,
+        "end": 2542,
+        "duration": 2373
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2623,
+        "duration": 2251
+      },
+      {
+        "name": "assets/logo-full-white.png",
+        "bytes": 95551,
+        "end": 4701,
+        "duration": 1922
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2068,
+        "duration": 1700
+      },
+      {
+        "name": "assets/img/team-endale-yvette-480.webp",
+        "bytes": 53606,
+        "end": 4551,
+        "duration": 1258
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3966,
+        "duration": 1387
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1641,
+        "duration": 1268
+      },
+      {
+        "name": "assets/img/team-joel-stripes-480.webp",
+        "bytes": 38642,
+        "end": 4289,
+        "duration": 1510
+      },
+      {
+        "name": "assets/logo-mono-black.png",
+        "bytes": 36453,
+        "end": 1288,
+        "duration": 1116
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3471,
+        "duration": 910
+      }
+    ],
+    "heroImageReady": null,
+    "teamCardCount": 6,
+    "name": "team",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 369,
+      "headingVisible": 369,
+      "usableFirstScreen": 369,
+      "domReady": 2443,
+      "load": 2466
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 224
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 412
+      }
+    ],
+    "lcp": 412,
+    "longTaskCount": 55,
+    "longTaskBlockingMs": 2242,
+    "navigation": {
+      "domContentLoaded": 2444,
+      "load": 2473,
+      "responseEnd": 930,
+      "htmlBytes": 13950479
+    },
+    "resourceCount": 0,
+    "resourceBytes": 0,
+    "largestResources": [],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "standalone-cpu",
+    "errors": []
+  }
+]

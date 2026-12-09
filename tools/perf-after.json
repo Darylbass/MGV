@@ -1,0 +1,360 @@
+[
+  {
+    "marks": {
+      "navAvailable": 119,
+      "headingVisible": 119,
+      "usableFirstScreen": 119,
+      "domReady": 375,
+      "load": 376
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 156
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 156
+      }
+    ],
+    "lcp": 156,
+    "longTaskCount": 113,
+    "longTaskBlockingMs": 448,
+    "navigation": {
+      "domContentLoaded": 376,
+      "load": 377,
+      "responseEnd": 7,
+      "htmlBytes": 50020
+    },
+    "resourceCount": 17,
+    "resourceBytes": 634654,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129750,
+        "end": 22,
+        "duration": 10
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 24,
+        "duration": 12
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 24,
+        "duration": 12
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 46,
+        "duration": 1
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 24,
+        "duration": 12
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 42,
+        "duration": 1
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 60,
+        "duration": 3
+      },
+      {
+        "name": "vendor/fonts/f16.woff2",
+        "bytes": 22128,
+        "end": 63,
+        "duration": 7
+      },
+      {
+        "name": "vendor/fonts/f13.woff2",
+        "bytes": 21032,
+        "end": 64,
+        "duration": 8
+      },
+      {
+        "name": "assets/img/hero-live-640.webp",
+        "bytes": 20676,
+        "end": 22,
+        "duration": 10
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "local",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 2836,
+      "headingVisible": 2836,
+      "usableFirstScreen": 2836,
+      "domReady": 3574,
+      "load": 3882
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 2904
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 2904
+      }
+    ],
+    "lcp": 2904,
+    "longTaskCount": 101,
+    "longTaskBlockingMs": 3131,
+    "navigation": {
+      "domContentLoaded": 3575,
+      "load": 3893,
+      "responseEnd": 704,
+      "htmlBytes": 50020
+    },
+    "resourceCount": 17,
+    "resourceBytes": 634654,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129750,
+        "end": 2533,
+        "duration": 2355
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2639,
+        "duration": 1929
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2212,
+        "duration": 1503
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3711,
+        "duration": 1143
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1790,
+        "duration": 1081
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3440,
+        "duration": 886
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 3368,
+        "duration": 753
+      },
+      {
+        "name": "vendor/fonts/f16.woff2",
+        "bytes": 22128,
+        "end": 3388,
+        "duration": 772
+      },
+      {
+        "name": "vendor/fonts/f13.woff2",
+        "bytes": 21032,
+        "end": 3719,
+        "duration": 1103
+      },
+      {
+        "name": "assets/img/hero-live-640.webp",
+        "bytes": 20676,
+        "end": 845,
+        "duration": 636
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "constrained",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 2675,
+      "headingVisible": 2675,
+      "usableFirstScreen": 2675,
+      "domReady": 3012,
+      "load": 4182
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 2760
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 2760
+      }
+    ],
+    "lcp": 2760,
+    "longTaskCount": 9,
+    "longTaskBlockingMs": 494,
+    "navigation": {
+      "domContentLoaded": 3023,
+      "load": 4187,
+      "responseEnd": 336,
+      "htmlBytes": 36571
+    },
+    "resourceCount": 19,
+    "resourceBytes": 720498,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 129750,
+        "end": 2406,
+        "duration": 2221
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 117873,
+        "end": 2466,
+        "duration": 2125
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 1912,
+        "duration": 1572
+      },
+      {
+        "name": "assets/img/team-endale-yvette-480.webp",
+        "bytes": 53606,
+        "end": 4138,
+        "duration": 878
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3741,
+        "duration": 1279
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1491,
+        "duration": 1151
+      },
+      {
+        "name": "assets/img/team-joel-stripes-480.webp",
+        "bytes": 38642,
+        "end": 4011,
+        "duration": 1314
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3329,
+        "duration": 885
+      },
+      {
+        "name": "assets/img/team-djeuta-daryl-480.webp",
+        "bytes": 29488,
+        "end": 3973,
+        "duration": 1276
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 3178,
+        "duration": 722
+      }
+    ],
+    "heroImageReady": null,
+    "teamCardCount": 6,
+    "name": "team",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 101,
+      "headingVisible": 101,
+      "usableFirstScreen": 101,
+      "domReady": 668,
+      "load": 676
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 148
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 148
+      }
+    ],
+    "lcp": 148,
+    "longTaskCount": 94,
+    "longTaskBlockingMs": 690,
+    "navigation": {
+      "domContentLoaded": 671,
+      "load": 677,
+      "responseEnd": 228,
+      "htmlBytes": 13819631
+    },
+    "resourceCount": 0,
+    "resourceBytes": 0,
+    "largestResources": [],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "standalone",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 405,
+      "headingVisible": 405,
+      "usableFirstScreen": 405,
+      "domReady": 2510,
+      "load": 2535
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 260
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 456
+      }
+    ],
+    "lcp": 456,
+    "longTaskCount": 104,
+    "longTaskBlockingMs": 3745,
+    "navigation": {
+      "domContentLoaded": 2520,
+      "load": 2543,
+      "responseEnd": 945,
+      "htmlBytes": 13819631
+    },
+    "resourceCount": 0,
+    "resourceBytes": 0,
+    "largestResources": [],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "standalone-cpu",
+    "errors": []
+  }
+]

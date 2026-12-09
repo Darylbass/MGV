@@ -1,0 +1,380 @@
+[
+  {
+    "marks": {
+      "loaderVisible": 143,
+      "loaderCountVisible": 143,
+      "domReady": 157,
+      "load": 272,
+      "loaderLogoVisible": 400,
+      "loaderCountComplete": 2427,
+      "overlayGone": 6020,
+      "navAvailable": 6020,
+      "headingVisible": 6020,
+      "usableFirstScreen": 6020
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 180
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 180
+      }
+    ],
+    "lcp": 180,
+    "longTaskCount": 37,
+    "longTaskBlockingMs": 200,
+    "navigation": {
+      "domContentLoaded": 172,
+      "load": 276,
+      "responseEnd": 8,
+      "htmlBytes": 56118
+    },
+    "resourceCount": 17,
+    "resourceBytes": 641706,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 131505,
+        "end": 20,
+        "duration": 5
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 123170,
+        "end": 29,
+        "duration": 14
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 26,
+        "duration": 11
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 73,
+        "duration": 2
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 27,
+        "duration": 12
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 75,
+        "duration": 3
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 75,
+        "duration": 3
+      },
+      {
+        "name": "vendor/fonts/f16.woff2",
+        "bytes": 22128,
+        "end": 75,
+        "duration": 3
+      },
+      {
+        "name": "vendor/fonts/f13.woff2",
+        "bytes": 21032,
+        "end": 93,
+        "duration": 3
+      },
+      {
+        "name": "assets/img/hero-live-640.webp",
+        "bytes": 20676,
+        "end": 25,
+        "duration": 10
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "local",
+    "errors": []
+  },
+  {
+    "marks": {
+      "loaderVisible": 199,
+      "loaderCountVisible": 199,
+      "loaderLogoVisible": 516,
+      "loaderCountComplete": 2578,
+      "domReady": 3968,
+      "load": 3969,
+      "overlayGone": 6803,
+      "navAvailable": 6803,
+      "headingVisible": 6804,
+      "usableFirstScreen": 6804
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 220
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 220
+      }
+    ],
+    "lcp": 3128,
+    "longTaskCount": 120,
+    "longTaskBlockingMs": 2345,
+    "navigation": {
+      "domContentLoaded": 3969,
+      "load": 3971,
+      "responseEnd": 862,
+      "htmlBytes": 56118
+    },
+    "resourceCount": 17,
+    "resourceBytes": 641706,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 131505,
+        "end": 2841,
+        "duration": 2658
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 123170,
+        "end": 3389,
+        "duration": 2518
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 2601,
+        "duration": 1733
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3718,
+        "duration": 852
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 2218,
+        "duration": 1348
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3644,
+        "duration": 776
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 1626,
+        "duration": 791
+      },
+      {
+        "name": "vendor/fonts/f16.woff2",
+        "bytes": 22128,
+        "end": 1581,
+        "duration": 751
+      },
+      {
+        "name": "vendor/fonts/f13.woff2",
+        "bytes": 21032,
+        "end": 3562,
+        "duration": 632
+      },
+      {
+        "name": "assets/img/hero-live-640.webp",
+        "bytes": 20676,
+        "end": 937,
+        "duration": 693
+      }
+    ],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "constrained",
+    "errors": []
+  },
+  {
+    "marks": {
+      "navAvailable": 2637,
+      "headingVisible": 2637,
+      "usableFirstScreen": 2637,
+      "domReady": 3028,
+      "load": 4197
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 2716
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 2716
+      }
+    ],
+    "lcp": 2716,
+    "longTaskCount": 7,
+    "longTaskBlockingMs": 383,
+    "navigation": {
+      "domContentLoaded": 3035,
+      "load": 4203,
+      "responseEnd": 360,
+      "htmlBytes": 36571
+    },
+    "resourceCount": 19,
+    "resourceBytes": 727550,
+    "largestResources": [
+      {
+        "name": "css/style.css",
+        "bytes": 131505,
+        "end": 2422,
+        "duration": 2252
+      },
+      {
+        "name": "js/main.js",
+        "bytes": 123170,
+        "end": 2503,
+        "duration": 2143
+      },
+      {
+        "name": "vendor/gsap/gsap.min.js",
+        "bytes": 72214,
+        "end": 1927,
+        "duration": 1566
+      },
+      {
+        "name": "assets/img/team-endale-yvette-480.webp",
+        "bytes": 53606,
+        "end": 4153,
+        "duration": 954
+      },
+      {
+        "name": "vendor/fonts/f18.woff2",
+        "bytes": 48256,
+        "end": 3764,
+        "duration": 1291
+      },
+      {
+        "name": "vendor/gsap/ScrollTrigger.min.js",
+        "bytes": 43380,
+        "end": 1506,
+        "duration": 1146
+      },
+      {
+        "name": "assets/img/team-joel-stripes-480.webp",
+        "bytes": 38642,
+        "end": 4012,
+        "duration": 1356
+      },
+      {
+        "name": "assets/img/noise.png",
+        "bytes": 33185,
+        "end": 3390,
+        "duration": 932
+      },
+      {
+        "name": "assets/img/team-djeuta-daryl-480.webp",
+        "bytes": 29488,
+        "end": 3974,
+        "duration": 1315
+      },
+      {
+        "name": "vendor/fonts/f26.woff2",
+        "bytes": 22288,
+        "end": 3202,
+        "duration": 735
+      }
+    ],
+    "heroImageReady": null,
+    "teamCardCount": 6,
+    "name": "team",
+    "errors": []
+  },
+  {
+    "marks": {
+      "loaderVisible": 69,
+      "loaderCountVisible": 69,
+      "loaderLogoVisible": 366,
+      "domReady": 373,
+      "load": 377,
+      "loaderCountComplete": 2492,
+      "overlayGone": 5999,
+      "navAvailable": 5999,
+      "headingVisible": 5999,
+      "usableFirstScreen": 5999
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 136
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 136
+      }
+    ],
+    "lcp": 136,
+    "longTaskCount": 47,
+    "longTaskBlockingMs": 345,
+    "navigation": {
+      "domContentLoaded": 374,
+      "load": 377,
+      "responseEnd": 222,
+      "htmlBytes": 13832453
+    },
+    "resourceCount": 0,
+    "resourceBytes": 0,
+    "largestResources": [],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "standalone",
+    "errors": []
+  },
+  {
+    "marks": {
+      "loaderVisible": 326,
+      "loaderCountVisible": 326,
+      "loaderLogoVisible": 686,
+      "domReady": 2345,
+      "load": 2350,
+      "loaderCountComplete": 2675,
+      "overlayGone": 6207,
+      "navAvailable": 6207,
+      "headingVisible": 6207,
+      "usableFirstScreen": 6207
+    },
+    "paint": [
+      {
+        "name": "first-paint",
+        "start": 184
+      },
+      {
+        "name": "first-contentful-paint",
+        "start": 368
+      }
+    ],
+    "lcp": 368,
+    "longTaskCount": 113,
+    "longTaskBlockingMs": 3353,
+    "navigation": {
+      "domContentLoaded": 2347,
+      "load": 2352,
+      "responseEnd": 883,
+      "htmlBytes": 13832453
+    },
+    "resourceCount": 0,
+    "resourceBytes": 0,
+    "largestResources": [],
+    "heroImageReady": true,
+    "teamCardCount": 0,
+    "name": "standalone-cpu",
+    "errors": []
+  }
+]
